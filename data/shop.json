@@ -1255,6 +1255,30 @@
       "40"
     ],
     "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+    },
+  {
+    "id": "design-105",
+    "name": "Grinch Pistol",
+    "image": "images/shop/Grinch Pistol.jpeg",
+    "alt": "Grinch Pistol engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+    },
+  {
+    "id": "design-105",
+    "name": "Jeepers Creepers",
+    "image": "images/shop/Jeepers Creepers.jpeg",
+    "alt": "Jeepers Creepers engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
   }
   
 ]
