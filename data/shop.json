@@ -1243,5 +1243,18 @@
       "40"
     ],
     "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+    },
+  {
+    "id": "design-105",
+    "name": "Grinch Rifle",
+    "image": "images/shop/101-Grinch Rilfe.jpeg",
+    "alt": "Grinch Rifle engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
   }
+  
 ]
