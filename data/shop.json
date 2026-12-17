@@ -1279,6 +1279,77 @@
       "40"
     ],
     "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+  },
+  {
+    "id": "design-100",
+    "name": "Beanie",
+    "image": "images/shop/Beanie.png",
+    "alt": "Beanie Girl engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+  },
+  {
+    "id": "design-101",
+    "name": "Buu",
+    "image": "images/shop/Buu.png",
+    "alt": "Buu engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+  },
+  {
+    "id": "design-102",
+    "name": "DeusVult",
+    "image": "images/shop/DeusVult.png",
+    "alt": "Deus Vult engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+  },
+  {
+    "id": "design-103",
+    "name": "Eagle Flag",
+    "image": "images/shop/EagleFlag.png",
+    "alt": "Eagle Flag engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+  },
+  {
+    "id": "design-104",
+    "name": "GokuShenron",
+    "image": "images/shop/GokuShenron.png",
+    "alt": "GokuShenron engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
+  },
+  {
+    "id": "design-105",
+    "name": "Vegeta",
+    "image": "images/shop/Vegeta.png",
+    "alt": "Vegeta engraved magazine by Cornerstone Tactical",
+    "supportedMagazines": [
+      "556",
+      "300",
+      "40"
+    ],
+    "description": "Actual Cornerstone Tactical engraving photo. Contact us to confirm magazine availability, engraving compatibility, and shipping eligibility before payment."
   }
-  
 ]
